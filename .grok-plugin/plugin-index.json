@@ -111,8 +111,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "af2834411a564d366f9cab63efb046d9084f4dba",
-      "version": "1.12.0",
+      "sha": "4025927176126634c454e2bce64f703ba0afd357",
+      "version": "1.14.0",
       "components": {
         "mcpServers": [
           {
@@ -140,6 +140,10 @@
           {
             "name": "debug-optimize-lcp",
             "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever…"
+          },
+          {
+            "name": "inspect-in-devtools",
+            "description": "Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/netw…"
           },
           {
             "name": "memory-leak-debugging",
